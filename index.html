@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <div class="cont-title">
+            <h1 class="title">To do list</h1>
+            <img src="to-do-list.png" alt="" style="width: 40px;">
+        </div>
+        <div class="quotes">
+            <h1>"Dreams don't work unless you do"</h1>
+            <img src="objectives.png" alt="" style="width: 40px;">
+        </div>
+        <div class="progress">
+        <div class="progress-status">
+            <div class="progress-letter">
+                <div class="progress-motiv">
+                    <p>Almost there...</p>
+                </div>
+                <div class="progress-bar">
+                    <p>You have <b>2</b> more task to complete</p>
+                </div>
+            </div>
+            <div class="progress-num">
+                <img  class="img1" src="reward.png" alt="" width="50px">
+                <img class="img2" src="flagman.png" alt="" width="50px" style="display: none;">
+
+            </div>
+        </div>
+        </div>
+        <span class="alert-msg" style="color: red; padding-left: 70px; margin-top: 30px; margin-bottom: 0%; font-size: 20px; display: none;">Type your task and then add </span>
+        <div class="input-container">
+            <input class="input" type="text" placeholder="Write your task here...">
+            <button id="btn" type="button" >+</button>
+        </div>
+        <div class="task-div">
+            <ul class="task">
+            </ul>
+       </div>
+
+
+
+    </div>
+<script src="script.js"></script>   
+</body>
+</html>
